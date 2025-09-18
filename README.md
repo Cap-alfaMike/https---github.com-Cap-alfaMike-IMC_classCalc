@@ -27,10 +27,14 @@ Uma calculadora de linha de comando simples para calcular o Índice de Massa Cor
 
 ## 📊 Exemplo de Saída
 --- Calculadora de IMC ---
+
 Digite seu peso em kg (ex: 70.5): 80
+
 Digite sua altura em metros (ex: 1.75): 1.75
 
+
 Seu IMC é: 26.12 Classificação: Sobrepeso
+
 Fontes (Norma ABNT):
 
 ORGANIZAÇÃO MUNDIAL DA SAÚDE. Obesity: preventing and managing the global epidemic. Report of a WHO consultation. Geneva: World Health Organization, 2000. (WHO Technical Report Series, n. 894).
